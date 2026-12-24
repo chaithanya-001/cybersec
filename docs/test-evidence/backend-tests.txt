@@ -1,0 +1,27 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_access_review (test_app.SentinelTests.test_access_review) ... ok
+test_assessment_reproducibility_and_remediation (test_app.SentinelTests.test_assessment_reproducibility_and_remediation) ... ok
+test_audit_chain_tamper_detection (test_app.SentinelTests.test_audit_chain_tamper_detection) ... ok
+test_csrf_origin_and_security_headers (test_app.SentinelTests.test_csrf_origin_and_security_headers) ... ok
+test_database_migration_and_seed_idempotency (test_app.SentinelTests.test_database_migration_and_seed_idempotency) ... ok
+test_event_alert_incident_workflow (test_app.SentinelTests.test_event_alert_incident_workflow) ... ok
+test_failed_attempt_rate_limit (test_app.SentinelTests.test_failed_attempt_rate_limit) ... ok
+test_import_and_live_assessment (test_app.SentinelTests.test_import_and_live_assessment) ... ok
+test_inventory_validation_duplicate_and_parameterization (test_app.SentinelTests.test_inventory_validation_duplicate_and_parameterization) ... ok
+test_login_cookie_and_logout (test_app.SentinelTests.test_login_cookie_and_logout) ... ok
+test_login_headers_and_invalid_password (test_app.SentinelTests.test_login_headers_and_invalid_password) ... ok
+test_manual_finding_and_closure (test_app.SentinelTests.test_manual_finding_and_closure) ... ok
+test_password_and_scores (test_app.SentinelTests.test_password_and_scores) ... ok
+test_password_change_revokes_session_and_sanitizes_validation (test_app.SentinelTests.test_password_change_revokes_session_and_sanitizes_validation) ... ok
+test_pdf_literal_escape_and_header (test_app.SentinelTests.test_pdf_literal_escape_and_header) ... ok
+test_rbac_viewer_and_analyst (test_app.SentinelTests.test_rbac_viewer_and_analyst) ... ok
+test_reports (test_app.SentinelTests.test_reports) ... ok
+test_session_expiration_and_hashes (test_app.SentinelTests.test_session_expiration_and_hashes) ... ok
+test_unauthenticated_protected_routes (test_app.SentinelTests.test_unauthenticated_protected_routes) ... ok
+test_user_management_and_revocation (test_app.SentinelTests.test_user_management_and_revocation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 12.789s
+
+OK

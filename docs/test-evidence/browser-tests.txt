@@ -1,0 +1,1 @@
+PASS: login, all 11 screens, assessment, asset creation, finding details, incident notes, PDF/CSV downloads, viewer restrictions, mobile layout; no uncaught browser errors.

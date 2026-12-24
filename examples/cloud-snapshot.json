@@ -1,0 +1,32 @@
+{
+  "policies": [
+    {
+      "name": "Imported baseline",
+      "scope": "all",
+      "enabled": true,
+      "mfa_required": true,
+      "compliant_device": true,
+      "block_legacy": true,
+      "session_reauth": true,
+      "exclude_privileged": false
+    }
+  ],
+  "cloud_configs": [
+    {
+      "name": "imported-storage",
+      "service": "Azure Storage",
+      "public_access": false,
+      "encryption": true,
+      "logging": true,
+      "least_privilege": true
+    }
+  ],
+  "network_segments": [
+    {
+      "name": "Imported isolated zone",
+      "default_deny": true,
+      "isolated": true,
+      "monitored": true
+    }
+  ]
+}

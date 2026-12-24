@@ -1,0 +1,18 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> sentinel-zero-trust-console@1.0.0 test
+> node --test tests/*.test.js
+
+✔ cookie parser handles encoded value and exact name (1.506643ms)
+✔ record search and status labels (0.348851ms)
+✔ risk class boundaries (0.490462ms)
+✔ UTC date formatting (27.270472ms)
+✔ API propagates validation errors (1.234491ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 217.038274

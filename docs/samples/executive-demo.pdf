@@ -1,0 +1,119 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3609 >>
+stream
+0.05 0.22 0.29 rg 0 790 595 52 re f
+0.15 0.76 0.71 rg 0 786 595 4 re f
+BT /F2 20 Tf 1 1 1 rg 38 807 Td (Executive security report) Tj ET
+BT /F1 9 Tf 0.32 0.40 0.47 rg 38 764 Td (Generated 2026-12-24T16:49:52+00:00 | Local lab; simulated inventory and authentic console events. Not) Tj ET
+BT /F1 9 Tf 0.32 0.40 0.47 rg 38 751 Td (a compliance certification.) Tj ET
+BT /F2 14 Tf 0.07 0.34 0.39 rg 38 713 Td (Security posture overview) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 692 Td (Last assessment score: 63/100) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 675 Td (Maturity: Defined) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 658 Td (Unresolved findings: 36) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 641 Td (Critical findings: 5) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 624 Td (MFA readiness: 7/11 \(64%\)) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 607 Td (Active incidents: 1) Tj ET
+BT /F2 14 Tf 0.07 0.34 0.39 rg 38 580 Td (Control coverage) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 559 Td (Identity: 66/100) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 542 Td (Device: 77/100) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 525 Td (Data: 80/100) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 508 Td (Network: 74/100) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 491 Td (Application: 25/100) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 474 Td (Cloud: 71/100) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 457 Td (Monitoring: 69/100) Tj ET
+BT /F2 14 Tf 0.07 0.34 0.39 rg 38 430 Td (Priority risk register \(top 10\)) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 409 Td (100/100 | Privileged account MFA | Ravi Kumar) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 392 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA | CIS 5, 6) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 376 Td (Require strong MFA for privileged access and review emergency access separately.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 359 Td (100/100 | Privileged account MFA | Emergency admin) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 342 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA | CIS 5, 6) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 326 Td (Require strong MFA for privileged access and review emergency access separately.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 309 Td (100/100 | Conditional Access MFA baseline | Tenant baseline) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 292 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA, PR.PS | CIS 6, 16) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 276 Td (Enable an all-scope MFA baseline without unreviewed privileged exclusions; test before) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 262 Td (enforcement.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 245 Td (100/100 | Cloud public access restricted | northstar-archive) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 228 Td (Owner: Unassigned | Status: open | NIST CSF PR.DS, PR.PS, DE.CM | CIS 3, 4, 8) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 212 Td (Restrict public access and review approved exceptions; use private networking where) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 198 Td (appropriate.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 181 Td (100/100 | Cloud public access restricted | app-compute) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 164 Td (Owner: Unassigned | Status: open | NIST CSF PR.DS, PR.PS, DE.CM | CIS 3, 4, 8) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 148 Td (Restrict public access and review approved exceptions; use private networking where) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 134 Td (appropriate.) Tj ET
+0.82 0.86 0.90 RG 38 43 m 557 43 l S
+BT /F1 8 Tf 0.37 0.44 0.50 rg 38 28 Td (Sentinel ZT | Local simulation report) Tj ET
+BT /F1 8 Tf 0.37 0.44 0.50 rg 500 28 Td (Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2940 >>
+stream
+0.05 0.22 0.29 rg 0 790 595 52 re f
+0.15 0.76 0.71 rg 0 786 595 4 re f
+BT /F2 20 Tf 1 1 1 rg 38 807 Td (Executive security report) Tj ET
+BT /F1 9 Tf 0.32 0.40 0.47 rg 38 764 Td (Generated 2026-12-24T16:49:52+00:00 | Local lab; simulated inventory and authentic console events. Not) Tj ET
+BT /F1 9 Tf 0.32 0.40 0.47 rg 38 751 Td (a compliance certification.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 723 Td (80/100 | MFA readiness | Ravi Kumar) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 706 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA | CIS 5, 6) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 690 Td (Enroll active accounts in appropriate strong MFA; validate enforcement through Conditional) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 676 Td (Access.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 659 Td (80/100 | MFA readiness | Nisha Rao) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 642 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA | CIS 5, 6) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 626 Td (Enroll active accounts in appropriate strong MFA; validate enforcement through Conditional) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 612 Td (Access.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 595 Td (80/100 | MFA readiness | Sam Taylor) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 578 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA | CIS 5, 6) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 562 Td (Enroll active accounts in appropriate strong MFA; validate enforcement through Conditional) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 548 Td (Access.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 531 Td (80/100 | MFA readiness | Emergency admin) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 514 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA | CIS 5, 6) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 498 Td (Enroll active accounts in appropriate strong MFA; validate enforcement through Conditional) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 484 Td (Access.) Tj ET
+BT /F2 10 Tf 0.10 0.19 0.26 rg 38 467 Td (80/100 | Legacy authentication blocked | Ravi Kumar) Tj ET
+BT /F1 9 Tf 0.10 0.19 0.26 rg 48 450 Td (Owner: Unassigned | Status: open | NIST CSF PR.AA | CIS 5, 6) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 48 434 Td (Disable legacy authentication and migrate dependent applications to modern authentication.) Tj ET
+BT /F2 14 Tf 0.07 0.34 0.39 rg 38 407 Td (Methodology) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 386 Td (Control scores are observed pass rates weighted by locally configured importance. Unknown or) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 372 Td (absent evidence is scored zero. Risk is likelihood x impact x 4, not CVSS. NIST CSF 2.0 and) Tj ET
+BT /F1 10 Tf 0.10 0.19 0.26 rg 38 358 Td (CIS Controls v8.1 mappings are illustrative. Verify actual tenant posture independently.) Tj ET
+0.82 0.86 0.90 RG 38 43 m 557 43 l S
+BT /F1 8 Tf 0.37 0.44 0.50 rg 38 28 Td (Sentinel ZT | Local simulation report) Tj ET
+BT /F1 8 Tf 0.37 0.44 0.50 rg 500 28 Td (Page 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000004123 00000 n 
+0000004259 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+7251
+%%EOF
